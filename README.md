@@ -13,6 +13,11 @@
 
 Australian Privacy Act 1988 (Cth), 13 Australian Privacy Principles (APPs), Notifiable Data Breaches (NDB) scheme, OAIC privacy guidance, and ACSC Essential Eight baseline alignment: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
+## Local Regulatory Requirements
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
+
 ***
 
 ## 1. Audit your site in 5 seconds (CLI)

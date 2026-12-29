@@ -23,6 +23,6 @@ Validate your tag governance using TAVARDT diagnostics:
 
 ---
 
-## Specialized Advisory
+## Specialised Advisory
 
 For tag governance, Privacy Act 1988 (OAIC) alignment, and ACSC security hardening in Australia, contact **[TAVARDT](https://ag.tavardt.com/au/contact/)**.
