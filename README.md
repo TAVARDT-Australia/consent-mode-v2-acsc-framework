@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Frequently Asked Questions (Australian Legal & Technical FAQ)
+
+### 1. How does this framework align with the Australian Privacy Act 1988 and APPs?
+
+It enforces `denied` defaults before tags execute to support APP 1 and APP 5 (openness and collection notice), restricts unauthorised tracking under APP 3 and APP 6, and pairs with `tavardtResetConsent()` for immediate direct-marketing opt-out under APP 7.
+
+### 2. What is the difference between OAIC and ACSC in this repository?
+
+The OAIC regulates privacy and the 13 Australian Privacy Principles under the Privacy Act 1988, whereas the ACSC publishes cybersecurity guidance such as the Essential Eight. This package handles Consent Mode v2 privacy controls while supporting clean, dependency-free tag governance.
+
+### 3. How should cross-border disclosures (APP 8) be handled for Google and Meta tags?
+
+Under APP 8, overseas disclosures of personal information require notice and safeguards. Keeping `ad_storage` and `ad_user_data` denied by default, enabling `ads_data_redaction`, and gating third-party pixels via `data-tavardt-consent` prevents unconsented overseas telemetry.
+
+### 4. Does Consent Mode v2 automatically block Meta, TikTok, or Hotjar scripts?
+
+No. Non-Google pixels must use `type="text/plain" data-tavardt-consent="marketing"` so the runtime only activates them once the visitor grants marketing authorisation.
+
+### 5. How can Australian teams validate compliance in CI/CD before release?
+
+Run `npx @tavardt-au/consent-mode-v2-framework https://your-site.com.au --strict` or integrate the GitHub Action in Pull Requests to block deploys scoring below 80/100.
+
+***
+
 ## Useful Links
 
 * **Free Web Validator (Browser):** https://tools.tavardt.com/au/consent-mode-v2-checker/
