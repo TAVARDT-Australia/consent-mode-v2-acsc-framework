@@ -1,7 +1,7 @@
 # Australian Privacy Principles (APPs) & Tag Governance Checklist
 
 **Regulatory Framework:** Australian Privacy Act 1988 (Cth), 13 Australian Privacy Principles (APPs), Notifiable Data Breaches (NDB) scheme, OAIC privacy guidance, and ACSC Essential Eight baseline alignment  
-**Maintained by:** [TAVARDT Australia](https://ag.tavardt.com/au/)
+**Maintained by:** [TAVARDT](https://ag.tavardt.com/au/)
 
 ---
 
@@ -19,10 +19,10 @@
 Validate your tag governance using TAVARDT diagnostics:
 
 * [Consent Mode v2 & Privacy Act 1988 (APPs) Validator](https://tools.tavardt.com/au/consent-mode-v2-checker/)
-* [TAVARDT Australia Diagnostic Portal](https://tools.tavardt.com/au/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/au/)
 
 ---
 
 ## Specialized Advisory
 
-For tag governance, Privacy Act 1988 (OAIC) alignment, and ACSC security hardening in Australia, contact **[TAVARDT Australia](https://ag.tavardt.com/au/contact/)**.
+For tag governance, Privacy Act 1988 (OAIC) alignment, and ACSC security hardening in Australia, contact **[TAVARDT](https://ag.tavardt.com/au/contact/)**.

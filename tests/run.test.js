@@ -49,7 +49,6 @@ test('White-box: activateDeferredScripts enforces multi-category authorization a
   };
   delete require.cache[require.resolve('../consent-mode-v2')];
   const api = require('../consent-mode-v2');
-  // Only marketing granted -> multi-category "marketing, analytics" must stay blocked!
   const count = api.activateDeferredScripts({ marketing: true, analytics: false });
   assert.equal(count, 1);
   assert.equal(replaced, 1);

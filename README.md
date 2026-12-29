@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Australian Privacy Act 1988 (Cth), 13 Australian Privacy Principles (APPs), Notifiable Data Breaches (NDB) scheme, OAIC privacy guidance, and ACSC Essential Eight baseline alignment — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+Australian Privacy Act 1988 (Cth), 13 Australian Privacy Principles (APPs), Notifiable Data Breaches (NDB) scheme, OAIC privacy guidance, and ACSC Essential Eight baseline alignment: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-au/consent-mode-v2-framework https://ag.tavardt.com/au/
 
 ```text
 ==============================================================
-  TAVARDT Australia — Consent Mode v2 & Privacy Act 1988 (APPs) Auditor
+  TAVARDT: Consent Mode v2 & Privacy Act 1988 (APPs) Auditor
 ==============================================================
   Target:  https://ag.tavardt.com/au/
   Score:   [####################] 100/100 (Grade A+)

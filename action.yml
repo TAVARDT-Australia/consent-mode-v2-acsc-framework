@@ -1,6 +1,6 @@
-name: 'TAVARDT Australia — Consent Mode v2 & Privacy Act 1988 (APPs) Auditor'
+name: 'TAVARDT: Consent Mode v2 & Privacy Act 1988 (APPs) Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and Privacy Act 1988 (APPs) compliance.'
-author: 'TAVARDT Australia'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'

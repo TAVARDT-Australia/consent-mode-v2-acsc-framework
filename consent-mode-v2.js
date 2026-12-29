@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & Privacy Act 1988 (APPs) Framework | TAVARDT Australia
- * Technical Standard: Australian Privacy Act 1988 (Cth), 13 Australian Privacy Principles (APPs), Notifiable Data Breaches (NDB) scheme, OAIC privacy guidance, and ACSC Essential Eight baseline alignment
- * Engineered by TAVARDT (https://ag.tavardt.com/au/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);
