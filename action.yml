@@ -1,0 +1,48 @@
+name: 'TAVARDT Australia — Consent Mode v2 & Privacy Act 1988 (APPs) Auditor'
+description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and Privacy Act 1988 (APPs) compliance.'
+author: 'TAVARDT Australia'
+branding:
+  icon: 'shield'
+  color: 'blue'
+inputs:
+  target:
+    description: 'Production/staging URL or local HTML file path to audit'
+    required: true
+  strict:
+    description: 'Fail the workflow if score is below 80'
+    required: false
+    default: 'true'
+  format:
+    description: 'Output format: scorecard, markdown, or json'
+    required: false
+    default: 'markdown'
+outputs:
+  report:
+    description: 'Generated audit report'
+    value: ${{ steps.audit.outputs.report }}
+runs:
+  using: 'composite'
+  steps:
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+    - name: Run TAVARDT Consent Mode v2 Audit
+      id: audit
+      shell: bash
+      run: |
+        FLAGS=""
+        if [ "${{ inputs.format }}" = "json" ]; then
+          FLAGS="$FLAGS --json"
+        elif [ "${{ inputs.format }}" = "markdown" ]; then
+          FLAGS="$FLAGS --markdown"
+        fi
+        if [ "${{ inputs.strict }}" = "true" ]; then
+          FLAGS="$FLAGS --strict"
+        fi
+        OUTPUT=$(node "${{ github.action_path }}/bin/cli.js" "${{ inputs.target }}" $FLAGS)
+        echo "$OUTPUT"
+        EOF=$(dd if=/dev/urandom bs=15 count=1 status=none | base64)
+        echo "report<<$EOF" >> "$GITHUB_OUTPUT"
+        echo "$OUTPUT" >> "$GITHUB_OUTPUT"
+        echo "$EOF" >> "$GITHUB_OUTPUT"

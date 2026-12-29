@@ -1,7 +1,49 @@
 {
   "name": "@tavardt-au/consent-mode-v2-framework",
-  "version": "1.0.0",
-  "description": "Google Consent Mode v2 implementation, tag sequencing, and Australian Privacy Principles technical compliance framework.",
+  "version": "1.1.0",
+  "description": "Google Consent Mode v2 runtime, pre-consent script blocker, npx CLI auditor, and GitHub Action for Privacy Act 1988 (APPs) (Australia).",
+  "main": "consent-mode-v2.js",
+  "types": "index.d.ts",
+  "bin": {
+    "tavardt-consent-audit": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./consent-mode-v2.js",
+    "./auditor": "./lib/auditor.js"
+  },
+  "files": [
+    "consent-mode-v2.js",
+    "index.d.ts",
+    "bin/",
+    "lib/",
+    "action.yml",
+    "checklist.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "audit": "node bin/cli.js"
+  },
+  "keywords": [
+    "google-consent-mode-v2",
+    "consent-mode-v2",
+    "privacy act 1988 (apps)",
+    "gtm",
+    "privacy",
+    "tavardt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TAVARDT-Australia/consent-mode-v2-acsc-framework.git"
+  },
+  "homepage": "https://tools.tavardt.com/au/consent-mode-v2-checker/",
+  "bugs": {
+    "url": "https://github.com/TAVARDT-Australia/consent-mode-v2-acsc-framework/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "license": "MIT",
   "author": "TAVARDT Australia (https://ag.tavardt.com/au/)"
 }

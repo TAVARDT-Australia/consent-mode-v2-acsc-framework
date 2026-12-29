@@ -1,31 +1,28 @@
-# Australian Privacy Principles & Tag Governance Checklist
+# Australian Privacy Principles (APPs) & Tag Governance Checklist
 
-**Marco Regulatório:** Australian Privacy Act 1988 (APPs) & ACSC Guidelines  
-**Mantido por:** [TAVARDT Australia](https://ag.tavardt.com/au/)  
-
----
-
-## Verificações Técnicas Obrigatórias
-
-* **APP 1 & APP 5 Compliance:** Provide clear notice of collection before executing marketing pixels.
-* **Default Consent Posture:** Ensure ad and analytics storage parameters default to 'denied' prior to user interaction.
-* **PII Protection Audits:** Inspect telemetry payloads to prevent the transmission of identifiable user metadata.
-* **Tag Sequencing in GTM:** Trigger analytics and remarketing strictly following verified consent update events.
+**Regulatory Framework:** Australian Privacy Act 1988 (Cth), 13 Australian Privacy Principles (APPs), Notifiable Data Breaches (NDB) scheme, OAIC privacy guidance, and ACSC Essential Eight baseline alignment  
+**Maintained by:** [TAVARDT Australia](https://ag.tavardt.com/au/)
 
 ---
 
-## Online Technical Tools
+## Mandatory Technical & Legal Controls
 
-Valide a implementação das suas etiquetas utilizando a suíte de diagnósticos da TAVARDT:
-
-* [Consent Mode v2 & Privacy Act Validator](https://tools.tavardt.com/au/consent-mode-v2-checker/)
-* [HTTP Security Headers Checker](https://tools.tavardt.com/au/security-headers-check/)
-* [DMARC & Anti-Spoofing Verifier](https://tools.tavardt.com/au/dmarc-checker/)
-* [Exposed Credentials & Secret Scanner](https://tools.tavardt.com/au/exposed-files-scanner/)
-* [Full Australian Diagnostic Portal](https://tools.tavardt.com/au/)
+* **APP 1 & APP 5 (Openness & Collection Notice):** Provide clear notice of personal information and identifier collection before executing marketing or analytics pixels.
+* **APP 3 & APP 6 (Lawful Collection & Use):** Enforce `denied` defaults for `ad_storage`, `ad_user_data`, `ad_personalization`, and `analytics_storage` prior to affirmative user consent.
+* **APP 7 (Direct Marketing Opt-Out):** Provide an immediate, frictionless opt-out mechanism (`tavardtResetConsent()`) for remarketing and targeted advertising signals.
+* **APP 8 (Cross-Border Disclosure):** Document overseas telemetry transfers (e.g., Google/Meta endpoints) and enable `ads_data_redaction` when consent is withheld.
 
 ---
 
-## Consultoria Especializada
+## Online Diagnostic Tools
 
-For tag auditing, conversion optimization, and ACSC privacy alignment in Australia, contact **[TAVARDT Australia](https://ag.tavardt.com/au/contact/)**.
+Validate your tag governance using TAVARDT diagnostics:
+
+* [Consent Mode v2 & Privacy Act 1988 (APPs) Validator](https://tools.tavardt.com/au/consent-mode-v2-checker/)
+* [TAVARDT Australia Diagnostic Portal](https://tools.tavardt.com/au/)
+
+---
+
+## Specialized Advisory
+
+For tag governance, Privacy Act 1988 (OAIC) alignment, and ACSC security hardening in Australia, contact **[TAVARDT Australia](https://ag.tavardt.com/au/contact/)**.
