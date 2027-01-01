@@ -169,4 +169,4 @@ Run `npx @tavardt-au/consent-mode-v2-framework https://your-site.com.au --strict
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
